@@ -1,0 +1,141 @@
+body {
+  background: linear-gradient(180deg, #1b102f, #05010a);
+  color: white;
+  font-family: 'Segoe UI', sans-serif;
+  height: 100vh;
+  margin: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 25px;
+  background: rgba(20, 10, 35, 0.5);
+  border-bottom: 2px solid #b26dff;
+  height: 60px;
+}
+
+header h2 { 
+  font-weight: bold;
+  color: #c084fc;
+  font-size: 20px;
+}
+
+.layout-3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 0.8fr;
+  gap: 10px;
+  padding: 10px;
+  height: calc(100vh - 60px - 40px);
+}
+
+footer {
+  background: rgba(20, 10, 35, 0.5);
+  padding: 8px;
+  text-align: center;
+  border-top: 2px solid #b26dff;
+  height: 40px;
+  font-size: 13px;
+}
+
+.control-panel {
+  background: rgba(255,255,255,0.05);
+  border: 2px solid #b26dff;
+  border-radius: 15px;
+  padding: 15px;
+  height: 100%;
+  text-align: center;
+  overflow: hidden;
+}
+
+.monitor-panel {
+  background: rgba(255,255,255,0.08);
+  border-left: 3px solid #b26dff;
+  padding: 10px;
+  border-radius: 10px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 8px;
+  overflow: hidden;
+}
+
+.monitor-title {
+  font-size: 17px;
+  font-weight: bold;
+  margin-bottom: 5px;
+  border-bottom: 1px solid #b26dff;
+  padding-bottom: 3px;
+  text-shadow: 0 0 5px #c084fc;
+}
+
+.monitor-box {
+  background: rgba(10, 5, 20, 0.5);
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #b26dff;
+  font-size: 13px;
+  height: 60px;
+  overflow: hidden;
+}
+
+.tag { 
+  color: #d8b4fe;
+  font-weight: bold;
+  font-size: 12px;
+}
+
+.btn-control {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  font-size: 22px;
+  color: white;
+  border: 2px solid #2a203d;
+}
+
+.control-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 8px;
+  margin-top: 5px;
+}
+
+.label { 
+  font-size: 12px; 
+  margin-top: 4px; 
+}
+
+.section-title {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 8px;
+  text-shadow: 0 0 6px #c084fc;
+}
+
+.btn-red { 
+  background: #d946ef; 
+}
+
+.btn-blue { 
+  background: #a855f7; 
+}
+
+.btn-black { 
+  background: #2a203d; 
+}
+
+.btn-white { 
+  background: #f3e8ff; 
+  color: #2a203d; 
+}
+
+.monitor-panel button {
+  font-size: 13px;
+  padding: 6px 10px;
+}

@@ -1,0 +1,70 @@
+body {
+  background: linear-gradient(180deg, #1b102f, #05010a);
+  color: white;
+  font-family: 'Segoe UI', sans-serif;
+  height: 100vh;
+  margin: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  flex-shrink: 0;
+  padding: 10px 30px;
+  background: rgba(20,10,35,0.5);
+  border-bottom: 2px solid #b26dff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.main-panel {
+  flex: 1;
+  padding: 10px;
+  overflow: hidden;
+}
+
+.grid-2col {
+  height: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.column {
+  display: grid;
+  grid-template-rows: 35% 65%;
+  gap: 12px;
+  height: 100%;
+}
+
+.monitor-container, .table-container {
+  background: rgba(255,255,255,0.05);
+  border: 2px solid #b26dff;
+  border-radius: 15px;
+  padding: 12px;
+  overflow: auto;
+}
+
+.monitor-title, .table-title {
+  color: #d8b4fe;
+  font-weight: bold;
+  margin-bottom: 6px;
+  text-align: center;
+  font-size: 1.1rem;
+  text-shadow: 0 0 6px #c084fc;
+}
+
+table {
+  font-size: 0.85rem;
+}
+
+footer {
+  flex-shrink: 0;
+  padding: 8px;
+  font-size: 0.8rem;
+  background: rgba(20,10,35,0.5);
+  border-top: 2px solid #b26dff;
+  text-align: center;
+}
